@@ -1,6 +1,6 @@
 # ProteGear CLI
 
-ProteGear CLI tools is an open source project to work with a CLI tool with ProteGear services and a GPS tracker named ALIVE from [ProteGear](https://protegear.com).
+TODO
 
 ## Purpose
 
