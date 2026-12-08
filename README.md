@@ -1,7 +1,5 @@
 # ProteGear CLI
 
-TODO
-
 ## Purpose
 
 The primary functions planned for this project are:
